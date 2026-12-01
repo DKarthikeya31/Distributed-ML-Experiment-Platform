@@ -4,4 +4,4 @@ Build a platform where researchers can:
 - Track metrics.
 - Save model checkpoints.
 - Compare experiment results.
-Technologies: Python, PyTorch, Ray, MLflow, Docker.
+  Technologies: Python, PyTorch, Ray, MLflow, Docker.
